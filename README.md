@@ -10,6 +10,8 @@ Sunbane is a first-person horror stealth-puzzle game set around a medieval vampi
 - **Push puzzles:** Move barrels and boxes. Boxes lock in place on reaching their stop area.
 - **Hazards:** Light areas drain health.
 - **Presentation:** Skippable opening video, voice-over for each game phase, background music, footsteps and a pause menu.
+
+[Watch the Trailer on YouTube](https://www.youtube.com/watch?v=yDhGmaZX8gU)
  
 ## Controls
  
