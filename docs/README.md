@@ -13,6 +13,7 @@ Welcome to the complete technical and design documentation for **Sunbane**, a 3D
 | 05 | [Assets & 3D Pipeline](05-assets-and-3d-pipeline.md) | Blender source files, FBX exports, 4K PBR texture sets, rigged characters/animations, audio clips, and cinematic/preview media inventory. |
 | 06 | [Level Design & Setup](06-level-design-and-setup.md) | Exact Build Settings scene order, Unity tags & layers (including exact `Enviroment` spelling), NavMesh assets, and step-by-step setup checklists. |
 | 07 | [Build & Deployment](07-build-and-deployment.md) | Prerequisites, Git LFS clone/pull workflow, running `SunBane/CRMW game.exe`, building from Unity, LFS storage policy, and troubleshooting. |
+| 08 | [QA & Playtesting Checklist](08-qa-and-testing-checklist.md) | Structured verification checklist for scene flow, stealth/detection, lasers & mirrors, push puzzles, win/lose states, and repo hygiene. |
 
 ## Repository Map
 

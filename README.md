@@ -85,3 +85,4 @@ Full project documentation lives in [`docs/`](docs/README.md):
 | [`docs/05-assets-and-3d-pipeline.md`](docs/05-assets-and-3d-pipeline.md) | Blender sources, 4K PBR texture sets, animations, audio & video inventory |
 | [`docs/06-level-design-and-setup.md`](docs/06-level-design-and-setup.md) | Build order, tags/layers, NavMesh setup, and level-building checklists |
 | [`docs/07-build-and-deployment.md`](docs/07-build-and-deployment.md) | Cloning, running, building, LFS storage policy, and troubleshooting |
+| [`docs/08-qa-and-testing-checklist.md`](docs/08-qa-and-testing-checklist.md) | Structured QA & playtesting checklist for scenes, gameplay systems, and repo hygiene |
